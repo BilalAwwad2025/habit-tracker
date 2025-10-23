@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/habit-tracker/static/css/main.61e9c31e.css",
+    "main.js": "/habit-tracker/static/js/main.1cf87f7c.js",
+    "static/js/453.20802302.chunk.js": "/habit-tracker/static/js/453.20802302.chunk.js",
+    "index.html": "/habit-tracker/index.html",
+    "main.61e9c31e.css.map": "/habit-tracker/static/css/main.61e9c31e.css.map",
+    "main.1cf87f7c.js.map": "/habit-tracker/static/js/main.1cf87f7c.js.map",
+    "453.20802302.chunk.js.map": "/habit-tracker/static/js/453.20802302.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.61e9c31e.css",
+    "static/js/main.1cf87f7c.js"
+  ]
+}
